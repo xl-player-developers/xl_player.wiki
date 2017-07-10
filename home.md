@@ -6,7 +6,7 @@ java code [`SimpleDemoActivity.java`](app/src/main/java/com/cls/xl/xl/SimpleDemo
 
 Android Layout [`activity_simple_demo.xml`](app/src/main/res/layout/activity_whack_a_mole.xml)
 
-类说明
+### 类说明
 * XLPlayer.java player主类 [code](https://github.com/xl-player-developers/xl_player/blob/master/xl-player-java/src/main/java/com/xl/media/library/base/XLPlayer.java) [文档](https://github.com/xl-player-developers/xl_player/wiki/XLPlayer)
 
 * MODEL_TYPE.java player状态变化回调类 [code](https://github.com/xl-player-developers/xl_player/blob/master/xl-player-java/src/main/java/com/xl/media/library/base/MODEL_TYPE.java) [文档](https://github.com/xl-player-developers/xl_player/wiki/MODEL_TYPE)
